@@ -1,4 +1,15 @@
-body {
-    display: flex;
-    font-family: "Roboto", sans-serif;
+main {
+    padding: 120px 50px;
+}
+
+fieldset {
+    border: none;
+}
+
+span {
+    font-style: italic;
+}
+
+main > header > h2 {
+    margin-bottom: 20px;
 }
