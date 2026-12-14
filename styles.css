@@ -1,0 +1,39 @@
+body {
+    display: flex;
+}
+
+header {
+    position: relative;
+}
+
+#bg-img {
+    width: 35vw;
+    height: 100vh;
+}
+
+#odin-logo {
+    position: absolute;
+    left: 220px;
+    transform: translate(-60%, -270%);
+    width: 8vw;
+}
+
+#odin {
+    position: absolute;
+    top: 47%;
+    left: 45%;
+    font-family: "Pinyon Script", cursive;
+    font-size: 6.3rem;
+    color: #EEEEEE;
+}
+
+header > p {
+    position: absolute;
+    bottom: 5px;
+    left: 26%;
+    color: white;
+}
+
+header > p > a {
+    color: white;
+}
