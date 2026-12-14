@@ -13,3 +13,8 @@ span {
 main > header > h2 {
     margin-bottom: 20px;
 }
+
+main > form {
+    margin-top: 50px;
+    font-weight: 500;
+}
