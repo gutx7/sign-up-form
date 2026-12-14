@@ -4,21 +4,63 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sign Up</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="styles/form-style.css">
+    <link rel="stylesheet" href="styles/left-style.css">
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <img src="image.jpg" alt="an open window floats above clouds with a flowing path " id="bg-img">
-        <img src="odin-lined.png" alt="odin logo" id="odin-logo">
+    <section>
+        <img src="images/image.jpg" alt="an open window floats above clouds with a flowing path " id="bg-img">
+        <img src="images/odin-lined.png" alt="odin logo" id="odin-logo">
         <h1 id="odin">Odin</h1>
         <p>Photo by <a href="https://unsplash.com/@_karsten?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Karsten Winegeart</a> on <a href="https://unsplash.com/photos/a-black-and-white-photo-of-wavy-lines-u5XgpCJZTuo?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></p>
-    </header>
+    </section>
     <main>
-        
+        <header>
+            <h1>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.</h1>
+            <h2>Sign up <span>now</span> to get started.</h2>
+            <h2>You know you want to</h2>
+        </header>
+        <form>
+            <legend>Let's do this!</legend>
+            <fieldset>
+                <div class="form-row">
+                    <label for="first-name">FIRST NAME</label>
+                    <input type="text" id="first-name" name="first-name" autocomplete="off" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="last-name">LAST NAME</label>
+                    <input type="text" id="last-name" name="last-name" autocomplete="off" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="email">EMAIL</label>
+                    <input type="email" id="email" name="email" autocomplete="off">
+                </div>
+
+                <div class="form-row">
+                    <label for="phone-num">PHONE NUMBER</label>
+                    <input type="tel" id="phone-num" name="phone-num" autocomplete="off">
+                </div>
+
+                <div class="form-row">
+                    <label for="password">PASSWORD</label>
+                    <input type="password" id="password" name="password" autocomplete="off" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="password-confirmation">CONFIRM PASSWORD</label>
+                    <input type="password" id="password-confirmation" name="password-confirmation" autocomplete="off" required>
+                </div>
+            </fieldset>
+            <button>Create Account</button>
+        </form>
+        <p>Already have an account?<a href="index.html">Log in</a></p>
     </main>
 </body>
 </html>
