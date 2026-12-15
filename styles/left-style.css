@@ -3,13 +3,13 @@ section {
 }
 
 #bg-img {
-    width: 40vw;
+    width: 50vw;
     height: 100vh;
 }
 
 #odin-logo {
     position: absolute;
-    left: 18%;
+    left: 22%;
     top: 43%;
     width: 8vw;
 }
