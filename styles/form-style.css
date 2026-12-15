@@ -3,7 +3,11 @@ main {
 }
 
 fieldset {
+    max-width: 520px;
     border: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
 }
 
 span {
@@ -14,7 +18,30 @@ main > header > h2 {
     margin-bottom: 20px;
 }
 
+main > header {
+    margin-left: 10px;
+}
+
 main > form {
     margin-top: 50px;
     font-weight: 500;
+}
+
+.form-row {
+    flex: 1;
+}
+
+form > legend {
+    margin-left: 10px;
+    font-size: 1.4rem;
+}
+
+form > button {
+    margin-left: 12px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+main > p {
+    margin-left: 12px;
 }
