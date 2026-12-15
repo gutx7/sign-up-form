@@ -75,4 +75,15 @@ main > p {
     border-radius: 3px;
     height: 2.4rem;
     width: 300px;
+    background-color: #f3f2f2;
+    outline: none;
+    padding: 8px;
+}
+
+.input:focus{
+    border-color: rgba(3, 113, 223, 0.793);
+}
+
+.input:user-invalid {
+    border-color: rgba(230, 20, 20, 0.448);
 }
